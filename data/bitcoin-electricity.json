@@ -21,7 +21,7 @@
  "smooth_default": false,
  "line_shape": "linear",
  "notes": "An estimate, not a measurement \u2014 the only such series on this site, which is why it is the only one drawn with a band. Cambridge infers power draw from the network hash rate and an assumed distribution of mining hardware. Sampled at month end from a daily index.",
- "updated": "2026-11-30T19:25:30Z",
+ "updated": "2026-12-07T19:49:48Z",
  "lines": [
   {
    "name": "Bitcoin network",
@@ -811,8 +811,12 @@
      187.4835417922861
     ],
     [
-     "2026-11-29",
-     156.19242337400829
+     "2026-11-30",
+     150.7397980596941
+    ],
+    [
+     "2026-12-06",
+     152.13609700210944
     ]
    ],
    "band": [
@@ -1797,9 +1801,14 @@
      335.74824456377144
     ],
     [
-     "2026-11-29",
-     77.81914204714681,
-     251.19244535505828
+     "2026-11-30",
+     75.45542082651886,
+     239.17430323514972
+    ],
+    [
+     "2026-12-06",
+     77.69752091844485,
+     227.47340389852897
     ]
    ]
   }
